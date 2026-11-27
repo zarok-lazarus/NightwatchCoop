@@ -19,14 +19,14 @@ and everyone's save keeps the progress. Free and open source. Needs your own gam
   the optional [Nightwatch Online](#nightwatch-online): see each other's games and press Join, no
   registration and no port forwarding.
 - **Made for PC.** 120 FPS and beyond, ultrawide, popular community patches, DLSS and FSR upscaling,
-  frame generation, and cheats you can switch on or off.
+  frame generation, cheats you can switch on or off, and an in-game Options menu made for PC to adjust these settings on the fly.
 - **Optional lighting.** Ten extra effects, all off until you switch them on (Graphics page, the
   in-game menu or the game's Options screen): better ambient occlusion, improved reflections, deeper
   surfaces, contact, soft sun and point light shadows, indirect lighting, volumetric sunlight, fog
   around lamps, and experimental ray traced lighting on graphics cards that support it.
 - **Your controls.** Remap every key and gamepad button.
 - **Chalice Dungeons together.** Explore every Chalice Dungeon that ships with the game as a party,
-  or pick one of about 200 community glyphs (Noxde's list) right at the Ritual Altar.
+  or pick one of about 200 community glyphs (Noxde's list) right at the Ritual Altar via the Chalice Glyph Browser menu.
 - **Faster loading.** Shorter loading screens and fades, and an optional one-time conversion of your
   game files (Engine page) that loads them faster still.
 - **An in-game map**, made from your own game files (see [The map](#the-map)).
